@@ -330,6 +330,70 @@
     color: var(--ink-muted);
   }
 
+  /* Editorial Naver Booking Benefit Callout */
+  .benefit-strip {
+    margin: 0 0 18px;
+    padding: 13px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: linear-gradient(100deg, rgba(154, 123, 86, 0.11) 0%, rgba(154, 123, 86, 0.05) 100%);
+    border: 1px solid rgba(154, 123, 86, 0.34);
+    border-left: 3px solid var(--accent);
+    color: var(--ink);
+  }
+
+  .benefit-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .benefit-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #03C75A;
+    flex: 0 0 auto;
+    box-shadow: 0 0 0 3px rgba(3, 199, 90, 0.16);
+  }
+
+  .benefit-text {
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.35;
+  }
+
+  .benefit-text strong {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .benefit-badge {
+    flex: 0 0 auto;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    border: 1px solid rgba(154, 123, 86, 0.42);
+    padding: 3px 7px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .benefit-strip {
+      background: linear-gradient(100deg, rgba(204, 169, 126, 0.14) 0%, rgba(204, 169, 126, 0.05) 100%);
+      border-color: rgba(204, 169, 126, 0.34);
+      border-left-color: var(--accent);
+    }
+
+    .benefit-badge {
+      border-color: rgba(204, 169, 126, 0.45);
+    }
+  }
+
   /* Editorial Underline Tabs */
   .tabs {
     display: flex;
@@ -468,8 +532,10 @@
   }
 
   .branch-tag {
-    color: var(--ink-muted);
-    letter-spacing: 0.02em;
+    color: var(--ink-soft);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
   }
 
   .branch-arrow {
@@ -611,6 +677,14 @@
         <span class="dir-count" id="branchCount">09</span>
       </div>
 
+      <div class="benefit-strip" role="note" aria-label="네이버 예약 혜택 안내">
+        <span class="benefit-main">
+          <span class="benefit-dot" aria-hidden="true"></span>
+          <span class="benefit-text">네이버로 예약 시 <strong>할인 혜택</strong></span>
+        </span>
+        <span class="benefit-badge">NAVER</span>
+      </div>
+
       <div class="tabs" role="tablist" aria-label="지역 선택">
         <button class="tab active" type="button" data-filter="all" role="tab" aria-selected="true">전체 <span class="tab-num">09</span></button>
         <button class="tab" type="button" data-filter="seoul" role="tab" aria-selected="false">서울 <span class="tab-num">02</span></button>
@@ -626,7 +700,7 @@
             <span class="branch-area">서초 · 반포 · 잠원</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">서울</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -638,7 +712,7 @@
             <span class="branch-area">송파 · 장지 · 위례</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">서울</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -650,7 +724,7 @@
             <span class="branch-area">분당 · 판교 · 운중동</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">성남</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -662,7 +736,7 @@
             <span class="branch-area">수지 · 성복 · 신봉 · 동백</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">용인</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -674,7 +748,7 @@
             <span class="branch-area">영통 · 망포 · 권선 · 광교</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">수원</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -686,7 +760,7 @@
             <span class="branch-area">동탄1 · 동탄2 · 반송 · 화성</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">화성</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -698,7 +772,7 @@
             <span class="branch-area">하남 · 미사 · 망월동</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">하남</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -710,7 +784,7 @@
             <span class="branch-area">다산 · 도농 · 남양주</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">남양주</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
@@ -722,7 +796,7 @@
             <span class="branch-area">능평 · 오포 · 태전 · 고산동</span>
           </span>
           <span class="branch-right">
-            <span class="branch-tag">광주</span>
+            <span class="branch-tag">예약하러가기</span>
             <svg class="branch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </span>
         </a>
